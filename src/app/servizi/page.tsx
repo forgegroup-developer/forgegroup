@@ -242,7 +242,7 @@ const studio = [
 export const metadata: Metadata = {
   title: "Servizi per imprese edili | Il Metodo FORGE",
   description:
-    "Come lavoriamo con un'impresa edile: la pubblicità la gestiamo noi, le richieste arrivano filtrate, e ogni settimana guardiamo insieme le trattative.",
+    "Si parte dallo studio di fattibilità sulla tua zona, poi gestiamo la pubblicità, filtriamo le richieste e il gestionale ti mostra quanto rende ogni euro.",
   alternates: { canonical: "/servizi" },
   openGraph: {
     title: "Servizi per imprese edili | Il Metodo FORGE",
