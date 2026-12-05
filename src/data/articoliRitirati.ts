@@ -36,6 +36,8 @@ export const CATEGORIE_RINOMINATE: Record<string, string> = {
 /** Casi studio che hanno cambiato indirizzo: il vecchio diceva "b2b" (14/10/2026). */
 export const CASI_RINOMINATI: Ritiro[] = [
   { slug: "software-b2b", destinazione: "/casi-studio/software-edilizia" },
+  // Caso tolto dal sito: Google lo cercava ancora e trovava un 404 (Search Console, 05/12/2026).
+  { slug: "hotel-hospitality", destinazione: "/casi-studio" },
 ];
 
 /** Indirizzi di categoria che non esistono più → dove vanno. */
